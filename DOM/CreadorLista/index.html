@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creador de listas</title>
+    <link rel="stylesheet" href="/Style/style.css">
+</head>
+
+<body>
+    <div id="navbar-container"></div>
+
+    <header>
+        <h1>Creador de listas</h1>
+        <p>Crear una lista a partir de los datos ingresados</p>
+    </header>
+
+    <div class="container">
+        <h1>5. DOM: Creador de listas</h1>
+        <input type="text" id="itemInput">
+        <button id="addItemButton" onclick="createList(event)">Agregar a la lista</button>
+        <h3>To do list ✅</h3>
+
+        <ul id="itemList">
+
+
+
+
+        </ul>
+
+    </div>
+
+</body>
+<script src="script.js"></script>
+<script>
+    fetch("/DOM/navbar.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("navbar-container").innerHTML = data;
+        });
+</script>
+
+</html>

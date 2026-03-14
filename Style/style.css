@@ -1,0 +1,123 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    text-align: center;
+}
+
+header{
+    background: #6a1b9a;
+    color: white;
+    padding: 30px;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.section{
+    margin-bottom: 50px;
+}
+
+.section h2{
+    color: #6a1b9a;
+}
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}
+
+.card a{
+    text-decoration: none;
+    color: #6a1b9a;
+    font-weight: bold;
+}
+
+#emergente{
+    color: red;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+nav{
+    background: #6a1b9a;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.15);
+    transition: background 0.2s;
+}
+
+nav a:hover{
+    background: rgba(255,255,255,0.25);
+}
+
+/* Estilos para botones redondeados y minimalistas */
+button {
+    border-radius: 8px;
+    padding: 10px 15px;
+    background: #9c27b0;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+    font-family: inherit;
+}
+
+button:hover {
+    background: #7b1fa2;
+}
+
+/* Estilos para inputs y selects */
+input, select {
+    border-radius: 4px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    margin: 5px 0;
+    font-family: inherit;
+}
+
+/* Estilos para listas: alineadas a la izquierda pero centradas en la página */
+.container ul, .container ol {
+    text-align: left;
+    max-width: 600px;
+    margin: 20px auto;
+    padding-left: 20px;
+}
+
+.container li {
+    margin-bottom: 5px;
+    background: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    list-style-position: inside;
+}

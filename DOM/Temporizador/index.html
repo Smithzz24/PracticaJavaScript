@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Temporizador</title>
+    <div id="navbar-container"></div>
+</head>
+
+<body>
+
+    <h2>Temporizador</h2>
+
+    <h1 id="tiempo">0</h1>
+
+    <button id="iniciar">Iniciar</button>
+    <button id="detener">Detener</button>
+    <button id="reiniciar">Reiniciar</button>
+
+</body>
+<script src="script.js"></script>
+<script>
+    fetch("/DOM/navbar.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("navbar-container").innerHTML = data;
+        });
+</script>
+
+</html>

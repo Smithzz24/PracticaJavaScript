@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mostrar mensaje de bienvenida</title>
+    <link rel="stylesheet" href="/Style/style.css">
+</head>
+
+<body>
+    <div id="navbar-container"></div>
+
+    <header>
+        <h1>Mostrar mensaje de bienvenida</h1>
+        <p>Ejercicio básico de DOM para mostrar texto en la página</p>
+    </header>
+
+    <div class="container">
+        <h3>1. DOM: Mostrar texto</h3>
+        <button id="saludar" onclick="saludar(event)">Saludar</button>
+        <p id="resultado"></p>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+    fetch("/DOM/navbar.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("navbar-container").innerHTML = data;
+        });
+</script>
+</body>
+</html>

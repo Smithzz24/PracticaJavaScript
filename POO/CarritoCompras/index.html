@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="/Style/style.css">
+</head>
+
+<body>
+    <div id="navbar-container"></div>
+
+    <header>
+        <h1>Carrito de Compras</h1>
+        <p>Sistema de carrito de compras con productos</p>
+    </header>
+
+    <div class="container">
+        <h2>Carrito de Compras</h2>
+
+        <form id="productoCarritoForm">
+
+            Producto:
+            <input type="text" id="nombreCarrito" required>
+
+            Precio:
+            <input type="number" id="precioCarrito" required>
+
+            <button type="submit">Agregar</button>
+
+        </form>
+
+        <ul id="listaCarrito"></ul>
+
+        <h3 id="totalCompra">Total: $0</h3>
+    </div>
+</body>
+<script src="script.js"></script>
+
+<script>
+    fetch("/POO/navbar.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("navbar-container").innerHTML = data;
+        });
+</script>
+
+</html>

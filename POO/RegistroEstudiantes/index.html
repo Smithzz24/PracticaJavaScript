@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Estudiantes</title>
+    <link rel="stylesheet" href="/Style/style.css">
+</head>
+
+<body>
+    <div id="navbar-container"></div>
+
+    <header>
+        <h1>Registro de Estudiantes</h1>
+        <p>Sistema para registrar estudiantes y sus notas</p>
+    </header>
+
+    <div class="container">
+        <h2>Registro de Estudiantes</h2>
+
+        <form id="estudianteForm">
+
+            Nombre:
+            <input type="text" id="nombreEstudiante" required>
+
+            Programa:
+            <input type="text" id="programa" required>
+
+            Nota Final:
+            <input type="number" id="nota" step="0.1" required>
+
+            <button type="submit">Registrar</button>
+
+        </form>
+
+        <ul id="listaEstudiantes"></ul>
+    </div>
+</body>
+<script src="script.js"></script>
+
+<script>
+    fetch("/POO/navbar.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("navbar-container").innerHTML = data;
+        });
+</script>
+
+</html>

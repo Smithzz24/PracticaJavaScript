@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de tareas</title>
+    <div id="navbar-container"></div>
+</head>
+
+<body>
+
+    <h2>Lista de tareas</h2>
+
+    <input type="text" id="tareaInput" placeholder="Nueva tarea">
+    <button id="agregarBtn">Agregar</button>
+
+    <ul id="listaTareas"></ul>
+
+</body>
+<script src="script.js"></script>
+<script>
+    fetch("/DOM/navbar.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("navbar-container").innerHTML = data;
+        });
+</script>
+
+</html>

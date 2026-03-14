@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suma de dos números</title>
+    <link rel="stylesheet" href="/Style/style.css">
+</head>
+
+<body>
+    <div id="navbar-container"></div>
+
+    <header>
+        <h1>Suma de dos números</h1>
+        <p>Sumar dos números ingresados por el usuario</p>
+    </header>
+
+    <div class="container">
+        <h3>2. DOM: Suma de dos números</h3>
+    <form action="suma.php" method="post">
+        <label for="num1">Número 1:</label>
+        <input type="number" id="num1" name="num1" required><br><br>
+
+        <label for="num2">Número 2:</label>
+        <input type="number" id="num2" name="num2" required><br><br>
+
+        <button type="button" onclick="calcularSuma(event)">Calcular Suma</button>
+    </form><br>
+
+    <div id="resultado"></div>    </div>
+    <script src="calcular.js"></script>
+    <script>
+        fetch("/DOM/navbar.html")
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById("navbar-container").innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

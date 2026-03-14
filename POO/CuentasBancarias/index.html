@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema Bancario</title>
+    <link rel="stylesheet" href="/Style/style.css">
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <header>
+        <h1>Sistema Bancario</h1>
+        <p>Sistema de cuentas bancarias con operaciones</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Crear Cliente</h2>
+
+        <form id="clienteForm">
+            Nombre:
+            <input type="text" id="nombre" required>
+            <button type="submit">Crear Cuenta</button>
+        </form>
+
+        <hr>
+
+        <h2>Operaciones</h2>
+
+        Cliente:
+        <select id="clientes"></select>
+
+        <br><br>
+
+        Monto:
+        <input type="number" id="monto">
+
+        <br><br>
+
+        <button onclick="depositar()">Depositar</button>
+        <button onclick="retirar()">Retirar</button>
+        <button onclick="consultarSaldo()">Consultar Saldo</button>
+
+        <h3 id="resultado"></h3>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <script>
+        fetch("/POO/navbar.html")
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById("navbar-container").innerHTML = data;
+            });
+    </script>
+</body>
+
+</html>

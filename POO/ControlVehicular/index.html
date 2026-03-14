@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control Vehicular</title>
+    <link rel="stylesheet" href="/Style/style.css">
+</head>
+
+<body>
+    <div id="navbar-container"></div>
+
+    <header>
+        <h1>Control Vehicular</h1>
+        <p>Sistema de registro y control de vehículos</p>
+    </header>
+
+    <div class="container">
+        <h2>Registro de Vehículos</h2>
+
+        <form id="vehiculoForm">
+
+            Placa:
+            <input type="text" id="placaVehiculo" required>
+
+            <button type="submit">Registrar Vehículo</button>
+
+        </form>
+
+        <br>
+
+        Vehículo:
+        <select id="listaVehiculos"></select>
+
+        <br><br>
+
+        <button onclick="acelerar()">Aumentar velocidad</button>
+        <button onclick="frenar()">Disminuir velocidad</button>
+        <button onclick="estadoVehiculo()">Ver estado</button>
+
+        <h3 id="resultadoVehiculo"></h3>
+    </div>
+</body>
+<script src="script.js"></script>
+
+<script>
+    fetch("/POO/navbar.html")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("navbar-container").innerHTML = data;
+        });
+</script>
+
+</html>
